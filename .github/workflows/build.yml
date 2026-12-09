@@ -15,7 +15,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unzip source
-        run: unzip -q "src(1).zip"
+        run: unzip -q src.zip
       - name: Download Stockfish (official)
         run: |
           curl -L -o sf.tar.gz https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-android-arm64-universal.tar.gz
